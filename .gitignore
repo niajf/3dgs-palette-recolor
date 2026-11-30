@@ -11,4 +11,7 @@ wheels/
 
 assets/
 references/
+music/
+
+*.mp4
 *.ply
