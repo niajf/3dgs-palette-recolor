@@ -172,7 +172,7 @@ def main(ref_dir, target_ply, n_palette, n_neighbors, keep_lightness, sh_rest_ra
         vertex, palette, n_neighbors, keep_lightness, sh_rest_ratio
     )
 
-    PlyData([vertex_out]).write("output4.ply")
+    PlyData([vertex_out]).write("output.ply")
 
 
 if __name__ == "__main__":
